@@ -2,6 +2,8 @@
 
 Snoopy now wants to sleep on your Android TV screen. Will you let him?
 
+<p align="center"><strong><a href="https://github.com/jeremykenedy/fire-tv-toolkit#desktop-app">Install with Fire TV Toolkit</a></strong><br>Download Toolkit for macOS, Windows or Linux, connect your TV and open <a href="https://github.com/jeremykenedy/fire-tv-toolkit/blob/main/docs/DESKTOP.md#install-all-screensavers">Screensavers</a>.</p>
+
 ## Features
 
 * Multiple Snoopy activites so you don't get bored
